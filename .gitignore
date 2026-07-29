@@ -3,5 +3,11 @@ pyvenv
 *cache
 .claude/
 *.DS_Store
+<<<<<<< HEAD
 .junie/
 *.zip
+=======
+*.zip
+.junie
+.env
+>>>>>>> 24a411a (add stuff)

@@ -1,0 +1,28 @@
+#!/bin/bash
+
+# Check if directory argument is provided
+if [ $# -eq 0 ]; then
+    echo "Usage: $0 <directory> [output_name]"
+    echo "Example: $0 my_folder my_archive.zip"
+    exit 1
+fi
+
+DIR="$1"
+OUTPUT="${2:-${DIR%/}.zip}"
+
+# Check if directory exists
+if [ ! -d "$DIR" ]; then
+    echo "Error: Directory '$DIR' not found"
+    exit 1
+fi
+
+# Create zip archive recursively
+echo "Zipping directory: $DIR"
+zip -r "$OUTPUT" "$DIR"
+
+if [ $? -eq 0 ]; then
+    echo "Successfully created: $OUTPUT"
+else
+    echo "Error creating zip archive"
+    exit 1
+fi

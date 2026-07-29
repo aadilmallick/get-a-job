@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Claude Skills Are THE Cheat Code of AI — Learn Them Now",
+    "url": "https://medium.com/stackademic/claude-skills-are-the-cheat-code-of-ai-learn-them-now-7baaefe785c9",
+    "publisher": "Stackademic",
+    "date": "2025",
+    "description": "Explains how Claude Skills work as reusable AI capabilities that allow developers to automate complex workflows and build powerful AI-assisted tools quickly. The article argues that learning how to structure and reuse these skills can dramatically increase productivity when working with AI models."
+  },
+  {
+    "title": "Learn to Build a Neural Network From Scratch — Yes, Really",
+    "url": "https://medium.com/stackademic/learn-to-build-a-neural-network-from-scratch-yes-really-cac4ca457efc",
+    "publisher": "Stackademic",
+    "date": "Sep 18, 2024",
+    "description": "A long tutorial that walks readers through the mathematical and conceptual foundations of neural networks, including vectors, matrices, derivatives, partial derivatives, perceptrons, feedforward computation, and backpropagation. The goal is to build a neural network from first principles while gaining intuition about how machine learning models actually work. :contentReference[oaicite:0]{index=0}"
+  },
+  {
+    "title": "The Ultimate Python Developer 2025 Roadmap",
+    "url": "https://medium.com/python-in-plain-english/the-ultimate-python-developer-2025-roadmap-6d274438de28",
+    "publisher": "Python in Plain English",
+    "date": "2025",
+    "description": "A structured learning roadmap for becoming a professional Python developer, covering fundamentals, advanced language features, frameworks like Django and FastAPI, data science tools, automation, and career-focused skills needed in the modern Python ecosystem."
+  },
+  {
+    "title": "The Complete Guide to Git Aliases",
+    "url": "https://medium.com/javascript-in-plain-english/the-complete-guide-to-git-aliases-60d7cebae047",
+    "publisher": "JavaScript in Plain English",
+    "date": "Sep 1, 2025",
+    "description": "Shows how Git aliases can simplify frequent commands by creating short shortcuts for operations like checkout, branch management, commits, logs, and status checks, helping developers speed up their daily workflows and reduce typing in the terminal."
+  },
+  {
+    "title": "Free Coding Superpowers With Jules — Google's Async Agent",
+    "url": "https://medium.com/javascript-in-plain-english/free-coding-superpowers-with-jules-googles-async-agent-a367430bfc39",
+    "publisher": "JavaScript in Plain English",
+    "date": "2025",
+    "description": "Introduces Jules, Google's asynchronous coding agent designed to help developers automate programming tasks. The article demonstrates how AI agents can assist with debugging, writing code, and managing development workflows."
+  },
+  {
+    "title": "Text Fragments on the Web — Quick Tips",
+    "url": "https://medium.com/javascript-in-plain-english/text-fragments-on-the-web-quick-tips-5b46efcf0a06",
+    "publisher": "JavaScript in Plain English",
+    "date": "2025",
+    "description": "A quick guide explaining text fragments in URLs, a browser feature that allows links to highlight specific text within a webpage. The article shows how developers can create links that scroll directly to highlighted content on a page."
+  }
+]

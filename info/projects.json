@@ -1,0 +1,200 @@
+[
+  {
+    "name": "VibeResume",
+    "demo": "https://viberesume-ai.vercel.app",
+    "repo": "https://github.com/aadilmallick/viberesume",
+    "description": "Winner of 'Best Gemini API Usage' at WM Hackathon 2025. A full-stack SaaS that transforms PDF resumes into professional, customizable portfolio websites using Gemini 2.5 Flash and Next.js."
+  },
+  {
+    "name": "Loolite",
+    "demo": "https://chromewebstore.google.com/detail/loolite/igegmcgjejildeifkifnbgkiafpjmkhg?hl=en",
+    "repo": "https://github.com/aadilmallick/loolite",
+    "description": "A lightweight Loom alternative for quick screen recording and sharing. Published on the Chrome Web Store, featuring streamlined recording workflows and instant shareable links."
+  },
+  {
+    "name": "VercelAI Playgrounds",
+    "repo": "https://github.com/aadilmallick/vercelai",
+    "description": "A research-driven project exploring the Vercel AI SDK, Gemini, and OpenAI APIs, creating high-level abstractions for multi-model AI workflows."
+  },
+  {
+    "name": "Portfolio",
+    "demo": "https://aadilmallick.com",
+    "repo": "https://github.com/aadilmallick/Portfolio",
+    "description": "A professional personal portfolio site showcasing software engineering projects and technical blog posts, built with TypeScript and SCSS for a high-performance, modern user experience."
+  },
+  {
+    "name": "Favsites",
+    "demo": "https://chromewebstore.google.com/detail/favsites-storage/milflkgnpcbgnbhgcdkgocfikiclcoce",
+    "repo": "https://github.com/aadilmallick/store-favorite-websites",
+    "description": "A high-performance Chrome extension for saving and managing favorite websites with a clean, searchable popup interface, published on the Chrome Web Store."
+  },
+  {
+    "name": "Image Clipboard",
+    "demo": "https://clipboard-image-to-url.netlify.app/",
+    "repo": "https://github.com/aadilmallick/image-clipboard-to-url",
+    "description": "A high-utility web tool that uploads images directly from the system clipboard and returns permanent shareable URLs, streamlining the screenshot-sharing workflow."
+  },
+  {
+    "name": "10000 Hours Extension",
+    "demo": "https://chromewebstore.google.com/detail/10000-hours/kmjlfnfhnkifeefcfihfbgdaklpkojaf",
+    "repo": "https://github.com/aadilmallick/10000-hours-extension",
+    "description": "A specialized Chrome extension for tracking progress towards the 10,000-hour mastery goal, featuring automated time logging for skill-based browsing. Data is synced to the cloud via github gists."
+  },
+  {
+    "name": "Personal Blog",
+    "repo": "https://github.com/aadilmallick/blog",
+    "demo": "https://aadilmallickblog.com/",
+    "description": "A high-performance personal blog built with Astro, featuring optimized content delivery and custom technical writing on web development and AI."
+  },
+  {
+    "name": "PIP Audio Player",
+    "demo": "https://pipaudio.netlify.app/",
+    "repo": "https://github.com/aadilmallick/pip-audio",
+    "description": "A persistent audio player leveraging the Picture-in-Picture API to keep playback controls accessible across all browser tabs for locally-stored or remote audio files."
+  },
+  {
+    "name": "Everyday XP Boost",
+    "demo": "https://everyday-xp-boost.vercel.app/",
+    "repo": "https://github.com/aadilmallick/everyday-xp-boost",
+    "description": "A gamified productivity dashboard SAAS that allows users to earn 'XP' for completing daily habits and tasks, hosted on Vercel."
+  },
+  {
+    "name": "Notion Spaced Repetition Automation",
+    "repo": "https://github.com/aadilmallick/notion-spaced-repetition-automation",
+    "description": "A backend automation tool for Notion that manages active recall and spaced repetition schedules for study notes using the Notion API, sends automated email reminders to do spaced repetition tasks."
+  },
+  {
+    "name": "Deno CLI Chat",
+    "repo": "https://github.com/aadilmallick/deno-cli-chat",
+    "description": "A CLI that recreates the agent loop for chatting with AI models in the terminal, built with Deno and Ollama."
+  },
+  {
+    "name": "Etsy Automation Scraping",
+    "repo": "https://github.com/aadilmallick/etsy-automation",
+    "description": "A project to automate uploading hundreds of sheet music listings to Gumroad and Etsy via web scraping via selenium."
+  },
+  {
+    "name": "Text Fragment URL",
+    "demo": "https://text-fragment-url-tool.netlify.app/",
+    "repo": "https://github.com/aadilmallick/text-fragment-url-tool",
+    "description": "A productivity tool leveraging the Text Fragment API to generate URLs that automatically scroll to and highlight specific text on a page, improving reference accuracy."
+  },
+  {
+    "name": "Latex 2 unicode",
+    "demo": "https://latex2unicode.netlify.app/",
+    "repo": "https://github.com/aadilmallick/latex2unicode",
+    "description": "A high-utility web app for converting LaTeX mathematical notation into Unicode characters for seamless use in plain-text environments like Discord and Slack."
+  },
+  {
+    "name": "Keep Awake",
+    "demo": "https://keepawake.netlify.app/",
+    "repo": "https://github.com/aadilmallick/wakelock-site",
+    "description": "A web app utilizing the Screen Wake Lock API and Picture-in-Picture mode to prevent screen sleep during long-running tasks or presentations."
+  },
+  {
+    "name": "Offline File Store",
+    "demo": "https://offlinefilestore.netlify.app/",
+    "repo": "https://github.com/aadilmallick/offline-file-store",
+    "description": "A PWA demonstrating the Origin Private File System (OPFS) API, providing persistent, high-performance offline file management directly in the browser."
+  },
+  {
+    "name": "Link Shortener",
+    "demo": "https://link-shortener-1.deno.dev/",
+    "repo": "https://github.com/aadilmallick/link-shortener",
+    "description": "A full-featured URL shortener built with Deno and React 19 (SSR). Features Google/GitHub OAuth, CRUD operations, and persistent storage via Deno KV."
+  },
+  {
+    "name": "Youtube Download Trimmer",
+    "demo": "https://youtube-download-trimmer.fly.dev/",
+    "repo": "https://github.com/aadilmallick/youtube-download-trimmer",
+    "description": "A full-stack tool that downloads and trims YouTube videos server-side using FFmpeg and Node.js, allowing users to download only the specific segments they need."
+  },
+  {
+    "name": "Global Scripts Manager",
+    "demo": "https://github.com/aadilmallick/global-scripts-manager",
+    "repo": "https://github.com/aadilmallick/global-scripts-manager",
+    "description": "A robust CLI tool for managing global bash scripts, automating PATH management and providing a centralized environment for developer utility scripts."
+  },
+  {
+    "name": "Chrome Summarizer",
+    "demo": "https://github.com/aadilmallick/chrome-summarizer",
+    "repo": "https://github.com/aadilmallick/chrome-summarizer",
+    "description": "A Manifest V3 extension that integrates with the built-in Chrome AI Summarization API to provide instant, local text summaries via the context menu."
+  },
+  {
+    "name": "Midi Visualizer",
+    "demo": "https://github.com/aadilmallick/midivisualizer",
+    "repo": "https://github.com/aadilmallick/midivisualizer",
+    "description": "A PWA designed for musicians to visualize MIDI files directly in the browser with low latency and high performance."
+  },
+  {
+    "name": "Key Stash Manager",
+    "demo": "https://github.com/aadilmallick/key-stash-manager",
+    "repo": "https://github.com/aadilmallick/key-stash-manager",
+    "description": "A secure, all-in-one solution for managing API keys and secrets across multiple projects, focusing on developer security and ease of access."
+  },
+  {
+    "name": "Deep Work Dashboard",
+    "demo": "https://deepworkdashboard.netlify.app/",
+    "repo": "https://github.com/aadilmallick/deep-work-dashboard",
+    "description": "A productivity dashboard combining a Pomodoro timer with binaural beats audio using the Web Audio API to facilitate focused deep work sessions."
+  },
+  {
+    "name": "Music Practice Dashboard",
+    "demo": "https://musicpracticedashboard.netlify.app/",
+    "repo": "https://github.com/aadilmallick/musician-practice-dashboard",
+    "description": "An all-in-one practice tool for musicians featuring a metronome, session timers, and Picture-in-Picture reference window support."
+  },
+  {
+    "name": "CloudNotes",
+    "demo": "https://cloudnotes-snowy.vercel.app",
+    "repo": "https://github.com/aadilmallick/cloudnotes",
+    "description": "A cloud-synced note-taking application built with Next.js and Turso (Distributed SQLite), providing a lightweight alternative to commercial note platforms."
+  },
+  {
+    "name": "Whisper Streamlit",
+    "demo": "https://github.com/aadilmallick/whisper-streamlit",
+    "repo": "https://github.com/aadilmallick/whisper-streamlit",
+    "description": "A local audio transcription and summarization tool powered by OpenAI's Whisper model and Streamlit, prioritizing data privacy and offline capability."
+  },
+  {
+    "name": "Ultimate Web Block",
+    "demo": "https://chromewebstore.google.com/detail/ultimate-web-blocker/aemknmcplkfnjpanaiclegbapbejendc",
+    "repo": "https://github.com/aadilmallick/ultimate-web-blocker",
+    "description": "A comprehensive productivity extension for Chrome featuring focus groups, incognito mode blocking, and advanced scheduling for website restrictions."
+  },
+  {
+    "name": "Youtube Bookmarker",
+    "demo": "https://chromewebstore.google.com/detail/youtube-bookmarker/afkamhoafddblohdfjldodabchpgfofg",
+    "repo": "https://github.com/aadilmallick/youtube-bookmarker",
+    "description": "A Chrome extension that allows users to save timestamps and attach personal notes to YouTube videos, enhancing the educational video experience."
+  },
+  {
+    "name": "Assorted VanillaJS",
+    "demo": "https://assortedvanillajs.netlify.app/",
+    "repo": "https://github.com/aadilmallick/assorted-vanillajs",
+    "description": "A collection of high-performance TypeScript utilities, recipes, and design patterns for modern Vanilla JS development."
+  },
+  {
+    "name": "Learn French Site",
+    "demo": "https://learncompletefrench.netlify.app/",
+    "repo": "https://github.com/aadilmallick/french-exercise-site",
+    "description": "A structured pedagogical resource for French learners (A1-B2), featuring interactive exercises and comprehensive grammar guides built with Docusaurus."
+  },
+  {
+    "name": "Daily Kanban",
+    "repo": "https://github.com/aadilmallick/daily-kanban",
+    "description": "A local-only productivity tool that integrates the Eisenhower Matrix with a daily-reset Kanban system to prevent backlog overwhelm."
+  },
+  {
+    "name": "CloneCalidraw",
+    "repo": "https://github.com/aadilmallick/cloneclalidraw",
+    "description": "A functional clone of Excalidraw's core features, implementing complex canvas manipulation and UI state management in React."
+  },
+  {
+    "name": "Three JS Notes",
+    "demo": "https://threejsnotes.netlify.app/",
+    "repo": "https://github.com/aadilmallick/my-notes-docusaurus",
+    "description": "A searchable personal knowledge base and technical documentation site covering Three.js, Git, and advanced JavaScript patterns."
+  }
+]
